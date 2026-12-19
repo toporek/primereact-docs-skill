@@ -5,7 +5,7 @@ Hook that manages enter/leave animations with CSS class transitions and visibili
 ## Usage
 
 ```tsx
-import { useMotion } from '@primereact/core/motion';
+import { useMotion } from '@primereact/headless/motion';
 ```
 
 ```tsx
